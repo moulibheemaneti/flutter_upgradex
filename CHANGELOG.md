@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.4.4](https://github.com/moulibheemaneti/flutter_upgradex/compare/flutter_upgradex-v0.4.3...flutter_upgradex-v0.4.4) (2026-12-09)
+
+
+### Miscellaneous
+
+* **deps:** upgrade flutter to 3.50.2 and all packages ([#24](https://github.com/moulibheemaneti/flutter_upgradex/issues/24)) ([bac7773](https://github.com/moulibheemaneti/flutter_upgradex/commit/bac777378df0ac14ac0474506ccef3bac9387f9b))
+
 ## [0.4.3](https://github.com/moulibheemaneti/flutter_upgradex/compare/flutter_upgradex-v0.4.2...flutter_upgradex-v0.4.3) (2026-11-12)
 
 
